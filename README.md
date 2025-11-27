@@ -1,5 +1,7 @@
 # A1
 
+**Author:** Prudhvi Vajja
+
 ## Part 1: The Luddy puzzle
 
 #### Initial State:
